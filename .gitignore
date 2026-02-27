@@ -1,0 +1,17 @@
+# API Keys and Secrets
+.env
+
+# Python Environment & Cache
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
